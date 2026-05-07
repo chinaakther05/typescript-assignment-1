@@ -1,4 +1,4 @@
-Pick and Omit: Smart Ways to Reuse Interfaces
+## Pick and Omit: Smart Ways to Reuse Interfaces
 In large projects, we often need only small parts of a large interface. Instead of rewriting code, TypeScript provides Pick and Omit to create specialized "slices" of a master interface.
 
 What are Pick and Omit?

@@ -1,4 +1,4 @@
-//The Power of Generics: Reusable & Type-Safe Code
+## The Power of Generics: Reusable & Type-Safe Code
 
 In software engineering, the primary goal is to write code that is both Reusable and Type-Safe. TypeScript Generics are the perfect tool to achieve this balance.
 

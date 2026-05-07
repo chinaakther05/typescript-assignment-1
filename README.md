@@ -1,108 +1,35 @@
-# TypeScript Assignment - Milestone 1
+## TypeScript Mastery: Scalable Solutions & Technical Insights
+This repository contains professional TypeScript implementations for various programming challenges. All solutions are located in the solutions.ts file, focusing on strict type safety and clean code principles.
 
-This project contains solutions for the Level 2 Milestone 1 Assignment. It includes 7 coding problems and 2 technical blog posts, all implemented using TypeScript to ensure strict typing and code quality.
+## Problem Solving Overview
+The solutions.ts file includes 7 core problems solved using modern TypeScript features:
 
----
+## Filter Even Numbers: Implemented using a for...of loop for explicit data handling.
 
-## 🚀 Problems and Solutions
+## Reverse String: A manual iteration approach to ensure performance without built-in array methods.
 
-### Problem 1: Filter Even Numbers
-A function that takes an array of numbers and returns only the even numbers.
-```typescript
-const filterEvenNumbers = (numbers: number[]): number[] => {
-    return numbers.filter(num => num % 2 === 0);
-};
-Problem 2: Reverse String
-A function that takes a string and returns it reversed.
+## Type Guarding: Used typeof checks to handle union types (string | number) safely.
 
-TypeScript
-const reverseString = (str: string): string => {
-    return str.split("").reverse().join("");
-};
-Problem 3: Type Guard
-A function that checks if the input is a string or a number using a Type Guard.
+## Generic Property Accessor: Leveraged Generics and keyof constraints for type-safe object access.
 
-TypeScript
-type StringOrNumber = string | number;
+## Object Transformation: Applied interfaces and the spread operator for immutable data updates.
 
-const checkType = (input: StringOrNumber): string => {
-    if (typeof input === "string") {
-        return "String";
-    } else {
-        return "Number";
-    }
-};
-Problem 4: Generic Function with Constraints
-A generic function to safely access a property from an object while ensuring the key exists.
+## OOP & Inheritance: Showcases class inheritance and formatted output using template literals.
 
-TypeScript
-const getProperty = <T, X extends keyof T>(obj: T, key: X) => {
-    return obj[key];
-};
-Problem 5: Interface and Object Transformation
-Defining a Book interface and creating a function to toggle its read status.
+## Array Intersection: Used functional methods like .filter() and .includes() for efficient set operations.
 
-TypeScript
-interface Book {
-    title: string;
-    author: string;
-    publishedYear: number;
-}
 
-const toggleReadStatus = (book: Book) => {
-    return {
-        ...book,
-        isRead: true
-    };
-};
-Problem 6: Class Inheritance (OOP)
-Demonstrating Object-Oriented Programming with a Person parent class and a Student subclass.
 
-TypeScript
-class Person {
-    constructor(public name: string, public age: number) {}
-}
+# Technical Blog Posts
+Blog 1: The Power of Generics
+Generics allow us to write reusable, type-safe components by passing types as arguments. They ensure our code stays DRY (Don't Repeat Yourself) while maintaining a strong connection between input and output data types.
 
-class Student extends Person {
-    constructor(name: string, age: number, public grade: string) {
-        super(name, age);
-    }
+Blog 2: Pick and Omit for Interface Reuse
+TypeScript's Pick and Omit utility types are essential for creating specialized "slices" of a master interface. This reduces code duplication and ensures a single "Source of Truth" for your data models.
 
-    getDetails(): string {
-        return `\"Name: ${this.name}, Age: ${this.age}, Grade: ${this.grade}\"`;
-    }
-}
-Problem 7: Array Intersection
-Finding common elements between two arrays using filter and includes.
+## How to Run
+Installation: npm install -g typescript
 
-TypeScript
-const getIntersection = (a: number[], b: number[]): number[] => {
-    return a.filter(x => b.includes(x));
-};
-📝 Technical Blog Posts
-Blog 1: Pick and Omit: Smart Ways to Reuse Interfaces
-In large projects, we often need only small parts of a large interface. Instead of rewriting code, TypeScript provides Pick and Omit to create specialized "slices" of a master interface.
+Compilation: tsc solutions.ts
 
-Pick: Selects specific properties from an existing interface.
-
-Omit: Removes specific properties and keeps everything else.
-
-DRY Principle: These allow us to reuse a single source of truth, making maintenance easy and reducing duplication.
-
-Blog 2: The Power of Generics: Reusable & Type-Safe Code
-Generics are essentially "Type Variables." Just as we pass values to functions as arguments, Generics allow us to pass Types as arguments.
-
-Reusability: Write one function that works for any data structure.
-
-Strict Typing: Unlike any, Generics maintain a solid connection between the input and output types.
-
-Scalability: It keeps your codebase robust as your data models evolve.
-
-🛠️ Installation and Setup
-Clone the repository.
-
-Install TypeScript globally: npm install -g typescript
-
-Compile the code: tsc solutions.ts
-
-Run the code: node solutions.js
+Execution: node solutions.js
